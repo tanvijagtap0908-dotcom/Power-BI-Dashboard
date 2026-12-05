@@ -30,3 +30,7 @@ Tanvi Jagtap
 [LinkedIn](https://www.linkedin.com/in/tanvijagtap/)
 
 [GitHub](https://github.com/tanvijagtap0908-dotcom)
+
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/9195e082-ece8-4ad4-8f82-5c9c3d27fe56" />
+
